@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101010">
+<title>Aroha Music vs Other YouTube Music Apps: Why ~5 MB Feels Faster — Aroha Music</title>
+<meta name="description" content="Compare APK sizes, speed, smart recommendations, and features across Aroha Music (5.46 MiB), InnerTune, OuterTune, Metrolist, SimpMusic, RiMusic, ViMusic, and official YouTube Music.">
+<link rel="canonical" href="https://arohamusic.app/blog/lightweight-youtube-music-apps-compared/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Aroha Music">
+<meta property="og:title" content="Aroha Music vs Other YouTube Music Apps: Why a ~5 MB Client Feels Faster">
+<meta property="og:description" content="Official GitHub APK sizes from 2.57 MiB to 57.04 MiB, plus a practical feature matrix across 8 Android YouTube Music apps.">
+<meta property="og:url" content="https://arohamusic.app/blog/lightweight-youtube-music-apps-compared/">
+<meta property="og:image" content="https://arohamusic.app/assets/social-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aroha Music compared against other YouTube Music apps.">
+<meta property="article:published_time" content="2026-12-26">
+<meta property="article:modified_time" content="2026-12-26">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Aroha Music vs Other YouTube Music Apps: Why a ~5 MB Client Feels Faster">
+<meta name="twitter:description" content="How Aroha packs adaptive radio, 6-provider lyrics, and Glimpses into a 5.46 MiB universal APK—compared to OuterTune, Metrolist, SimpMusic &amp; more.">
+<meta name="twitter:image" content="https://arohamusic.app/assets/social-cover.png">
+<link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/jakarta-regular.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="/assets/jakarta-bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/styles.css">
+<script src="/app.js" defer></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Aroha Music vs Other YouTube Music Apps: Why a ~5 MB Client Feels Faster","description":"Compare APK sizes, maintenance status, smart discovery, and trade-offs across Aroha Music, InnerTune, OuterTune, Metrolist, SimpMusic, RiMusic, ViMusic, and the official YouTube Music app.","image":"https://arohamusic.app/assets/social-cover.png","datePublished":"2026-12-26","dateModified":"2026-12-26","mainEntityOfPage":{"@type":"WebPage","@id":"https://arohamusic.app/blog/lightweight-youtube-music-apps-compared/"},"author":{"@type":"Organization","name":"Aroha Music","url":"https://arohamusic.app/"},"publisher":{"@type":"Organization","name":"Aroha Music","url":"https://arohamusic.app/","logo":{"@type":"ImageObject","url":"https://arohamusic.app/assets/apple-touch-icon.png"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://arohamusic.app/"},{"@type":"ListItem","position":2,"name":"Comparisons","item":"https://arohamusic.app/blog/"},{"@type":"ListItem","position":3,"name":"Lightweight YouTube Music Apps Compared","item":"https://arohamusic.app/blog/lightweight-youtube-music-apps-compared/"}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="/" aria-label="Aroha Music home"><img src="/assets/icon.svg" alt="" width="38" height="38"><span>aroha<span class="brand-light">music</span><span class="brand-period">.</span></span></a>
+  <nav class="desktop-nav" aria-label="Main navigation">
+    <a href="/#experience">Screenshots</a>
+    <a href="/#features">Features</a>
+    <a href="/blog/" aria-current="page">Comparisons</a>
+    <a href="/#faq">FAQs</a>
+    <a href="/#contact">Contact</a>
+  </nav>
+  <div class="header-actions">
+    <a class="button button-small" href="/#download">Download APK</a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open navigation"><span></span><span></span></button>
+  </div>
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+    <a href="/#experience">Screenshots</a>
+    <a href="/#features">Features</a>
+    <a href="/blog/" aria-current="page">Comparisons</a>
+    <a href="/#faq">FAQs</a>
+    <a href="/#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main" class="article-page article-wide section-shell">
+  <nav class="breadcrumb" aria-label="Breadcrumb">
+    <a href="/">Home</a><span aria-hidden="true">/</span><a href="/blog/">Comparisons</a><span aria-hidden="true">/</span><span aria-current="page">Lightweight YouTube Music Apps Compared</span>
+  </nav>
+
+  <article>
+    <header class="post-header">
+      <p class="eyebrow">ECOSYSTEM COMPARISON</p>
+      <h1>Aroha Music vs other YouTube Music apps:<br><span class="accent">Why ~5 MB feels faster.</span></h1>
+      <p class="post-lead">Open-source music apps have grown rapidly—some into 16 MB, 30 MB, or 57 MB multi-platform suites, while earlier favorites have quietly been archived. Here is where Aroha Music fits in 2026 if you want a smart, fast, Android-native client around 5 MB.</p>
+      <div class="article-meta">
+        <span>By <strong>Aroha Music</strong></span>
+        <span>Published <strong>December 26, 2026</strong></span>
+        <span>7 min read</span>
+      </div>
+    </header>
+
+    <div class="stat-strip" aria-label="Size advantage highlights">
+      <div class="stat-card stat-card-accent">
+        <span class="stat-value">1.8×–5×</span>
+        <span class="stat-label">Smaller than OuterTune Core (9.61 MiB) and Full (27.27 MiB)</span>
+      </div>
+      <div class="stat-card stat-card-accent">
+        <span class="stat-value">3×</span>
+        <span class="stat-label">Smaller than Metrolist Full (16.60 MiB universal APK)</span>
+      </div>
+      <div class="stat-card stat-card-accent">
+        <span class="stat-value">5.2×–10.4×</span>
+        <span class="stat-label">Smaller than SimpMusic FOSS arm64 (28.62 MiB) &amp; Full universal (57.04 MiB)</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-value">~40–80 MB</span>
+        <span class="stat-label">Typical Google Play download range for official YouTube Music</span>
+      </div>
+    </div>
+
+    <nav class="toc-box" aria-labelledby="toc-all-heading">
+      <h2 id="toc-all-heading">In this guide</h2>
+      <ol>
+        <li><a href="#size-chart">APK size reality check</a></li>
+        <li><a href="#release-table">Release &amp; APK breakdown</a></li>
+        <li><a href="#feature-matrix">Feature &amp; philosophy matrix</a></li>
+        <li><a href="#how-5mb">How Aroha stays ~5 MB without feeling bare</a></li>
+        <li><a href="#who-wins">Which app fits your listening style?</a></li>
+      </ol>
+    </nav>
+
+    <p>Every open-source YouTube Music client makes a trade-off. Some chase feature checklists across Android, iOS, and desktop—bringing larger binary footprints, extra frameworks, and heavier settings menus along for the ride. Others stay tiny simply by stopping development years ago.</p>
+    <p><strong>Aroha Music</strong> aims squarely at the sweet spot: the smallest <em>actively maintained</em> full-featured Android client we compared, with smart local discovery and disciplined runtime engineering baked right in.</p>
+
+    <h2 id="size-chart">1. APK size reality check</h2>
+    <p>All bars below plot exact GitHub release APK sizes on a single linear scale from 0 to 60 MiB, pulled on December 26, 2026:</p>
+
+    <div class="size-chart" role="figure" aria-labelledby="all-chart-title">
+      <p class="size-chart-title" id="all-chart-title">GitHub release APK sizes across open-source YouTube Music clients (MiB)</p>
+      <div class="size-row">
+        <div class="size-name">ViMusic v0.5.4 <small>Archived (Nov 2022)</small></div>
+        <div class="size-track" aria-hidden="true"><span class="size-bar size-bar-muted w-all-vimusic"></span></div>
+        <div class="size-val">2.57 MiB</div>
+      </div>
+      <div class="size-row size-row-aroha">
+        <div class="size-name">Aroha Music v1.4.1 <small>Standard build (no Firebase)</small></div>
+        <div class="size-track" aria-hidden="true"><span class="size-bar w-all-aroha-std"></span></div>
+        <div class="size-val">4.74 MiB</div>
+      </div>
+      <div class="size-row size-row-aroha">
+        <div class="size-name">Aroha Music v1.4.1 <small>Official signed universal APK</small></div>
+        <div class="size-track" aria-hidden="true"><span class="size-bar w-all-aroha-rel"></span></div>
+        <div class="size-val">5.46 MiB</div>
+      </div>
+      <div class="size-row">
+        <div class="size-name">InnerTune v0.5.10 <small>FOSS build (Sep 2024)</small></div>
+        <div class="size-track" aria-hidden="true"><span class="size-bar w-all-it-foss"></span></div>
+        <div class="size-val">6.54 MiB</div>
+      </div>
+      <div class="size-row">
+        <div class="size-name">OuterTune v0.10.1 <small>Core build (Dec 2025)</small></div>
+        <div class="size-track" aria-hidden="true"><span class="size-bar w-all-ot-core"></span></div>
+        <div class="size-val">9.61 MiB</div>
+      </div>
+      <div class="size-row">
+        <div class="size-name">Metrolist v14.2.1 <small>FOSS build (Dec 2026)</small></div>
+        <div class="size-track" aria-hidden="true"><span class="size-bar w-all-ml-foss"></span></div>
+        <div class="size-val">15.52 MiB</div>
+      </div>
+      <div class="size-row">
+        <div class="size-name">Metrolist v14.2.1 <small>Full build (Dec 2026)</small></div>
+        <div class="size-track" aria-hidden="true"><span class="size-bar w-all-ml-full"></span></div>
+        <div class="size-val">16.60 MiB</div>
+      </div>
+      <div class="size-row">
+        <div class="size-name">InnerTune v0.5.10 <small>Full arm64-v8a (Sep 2024)</small></div>
+        <div class="size-track" aria-hidden="true"><span class="size-bar w-all-it-arm64"></span></div>
+        <div class="size-val">24.61 MiB</div>
+      </div>
+      <div class="size-row">
+        <div class="size-name">OuterTune v0.10.1 <small>Full build with FFmpeg (Dec 2025)</small></div>
+        <div class="size-track" aria-hidden="true"><span class="size-bar w-all-ot-full"></span></div>
+        <div class="size-val">27.27 MiB</div>
+      </div>
+      <div class="size-row">
+        <div class="size-name">SimpMusic v2.9.0 <small>Full arm64-v8a (Dec 2026)</small></div>
+        <div class="size-track" aria-hidden="true"><span class="size-bar w-all-sm-arm64"></span></div>
+        <div class="size-val">30.29 MiB</div>
+      </div>
+      <div class="size-row">
+        <div class="size-name">SimpMusic v2.9.0 <small>Full universal APK (Dec 2026)</small></div>
+        <div class="size-track" aria-hidden="true"><span class="size-bar w-all-sm-univ"></span></div>
+        <div class="size-val">57.04 MiB</div>
+      </div>
+      <p class="size-chart-note">Scale: 0 to 60 MiB. Only exact GitHub release APKs are plotted above. For reference, the official YouTube Music app on Google Play typically downloads at roughly 40–80 MB depending on device architecture, before caching artwork or offline audio.</p>
+    </div>
+
+    <p>Notice the only smaller APK in the entire chart is ViMusic v0.5.4 (2.57 MiB)—a repository that was archived years ago with its last release in November 2022. Among actively updated clients shipping in 2026, <strong>Aroha Music sits in a category of its own around 5 MB.</strong></p>
+
+    <h2 id="release-table">2. Release &amp; APK breakdown</h2>
+    <div tabindex="0" role="region" aria-labelledby="all-sizes-caption" class="table-wrapper">
+      <table class="tbl-all-sizes">
+        <caption id="all-sizes-caption">Latest GitHub releases &amp; status (checked Dec 26, 2026)</caption>
+        <thead>
+          <tr>
+            <th scope="col">App</th>
+            <th scope="col">Latest Release</th>
+            <th scope="col">Status</th>
+            <th scope="col">APK Size (MiB)</th>
+            <th scope="col">Architecture / Build</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="row-highlight">
+            <th scope="row">Aroha Music</th>
+            <td>v1.4.1 (Dec 26, 2026)</td>
+            <td><span class="tag-pill tag-active">Active</span></td>
+            <td><strong>5.46</strong> (4.74 no-Firebase)</td>
+            <td>Single universal APK</td>
+          </tr>
+          <tr>
+            <th scope="row">InnerTune</th>
+            <td>v0.5.10 (Sep 1, 2024)</td>
+            <td><span class="tag-pill tag-stale">Stale</span></td>
+            <td>6.54 / 19.68–25.85</td>
+            <td>FOSS / Full per-ABI</td>
+          </tr>
+          <tr>
+            <th scope="row">OuterTune</th>
+            <td>v0.10.1 (Dec 19, 2025)</td>
+            <td><span class="tag-pill tag-active">Active fork</span></td>
+            <td>9.61 / 27.27</td>
+            <td>Core / Full (FFmpeg)</td>
+          </tr>
+          <tr>
+            <th scope="row">Metrolist</th>
+            <td>v14.2.1 (Dec 26, 2026)</td>
+            <td><span class="tag-pill tag-active">Active</span></td>
+            <td>15.52 / 16.60</td>
+            <td>FOSS / Full</td>
+          </tr>
+          <tr>
+            <th scope="row">SimpMusic</th>
+            <td>v2.9.0 (Dec 19, 2026)</td>
+            <td><span class="tag-pill tag-active">Active</span></td>
+            <td>28.62–30.29 / 54.78–57.04</td>
+            <td>arm64-v8a / universal</td>
+          </tr>
+          <tr>
+            <th scope="row">RiMusic</th>
+            <td>v0.6.76 (Mar 21, 2025)</td>
+            <td><span class="tag-pill tag-archived">Archived</span></td>
+            <td>No GitHub APK asset</td>
+            <td>Repository archived</td>
+          </tr>
+          <tr>
+            <th scope="row">ViMusic</th>
+            <td>v0.5.4 (Nov 4, 2022)</td>
+            <td><span class="tag-pill tag-archived">Archived</span></td>
+            <td>2.57</td>
+            <td>Repository archived</td>
+          </tr>
+          <tr>
+            <th scope="row">YouTube Music (official)</th>
+            <td>Rolling Play Store</td>
+            <td><span class="tag-pill tag-active">Proprietary</span></td>
+            <td>~40–80 MB typical</td>
+            <td>Split APK by device</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-caption-note">Open-source rows are exact bytes converted to MiB from GitHub’s Releases API on December 26, 2026. Official YouTube Music range reflects typical Android Play Store download sizes.</p>
+
+    <h2 id="feature-matrix">3. Feature &amp; philosophy matrix</h2>
+    <p>Bigger isn’t automatically bad—many apps are larger because they bundle extra codecs, cross-platform libraries, or specialized audio plugins. Here is how each app’s core priorities line up:</p>
+
+    <div tabindex="0" role="region" aria-labelledby="all-feat-caption" class="table-wrapper">
+      <table class="tbl-all-features">
+        <caption id="all-feat-caption">Feature priorities across active Android clients</caption>
+        <thead>
+          <tr>
+            <th scope="col">App</th>
+            <th scope="col">Account Required</th>
+            <th scope="col">Smart Discovery</th>
+            <th scope="col">Lyrics</th>
+            <th scope="col">Offline / Local</th>
+            <th scope="col">Android Auto</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="row-highlight">
+            <th scope="row">Aroha Music</th>
+            <td>No (no login or cloud sync)</td>
+            <td>Unified local engine, adaptive radio steering &amp; Glimpses</td>
+            <td>6 providers w/ learned word-timed fallback, 4 styles</td>
+            <td>Supported downloads + local audio import</td>
+            <td>Yes</td>
+          </tr>
+          <tr>
+            <th scope="row">InnerTune (v0.5.10)</th>
+            <td>Optional Google login</td>
+            <td>Standard YTM discovery</td>
+            <td>Synced lyrics (2024 release)</td>
+            <td>Caching &amp; offline downloads</td>
+            <td>Yes (via Unknown sources)</td>
+          </tr>
+          <tr>
+            <th scope="row">OuterTune</th>
+            <td>Optional Google login</td>
+            <td>Standard YTM + local focus</td>
+            <td>Synced &amp; word/LRC/TTML</td>
+            <td>Strong local player (MP3, FLAC, OGG, ALAC)</td>
+            <td>Yes</td>
+          </tr>
+          <tr>
+            <th scope="row">Metrolist</th>
+            <td>Optional Google login</td>
+            <td>Account-synced YTM feeds</td>
+            <td>Synced, translations &amp; romanization</td>
+            <td>Offline downloads &amp; caching</td>
+            <td>Yes</td>
+          </tr>
+          <tr>
+            <th scope="row">SimpMusic</th>
+            <td>Optional Google login</td>
+            <td>YTM + SponsorBlock &amp; recognition</td>
+            <td>Word-by-word, AI translation &amp; romanization</td>
+            <td>Offline caching &amp; downloads</td>
+            <td>Yes</td>
+          </tr>
+          <tr>
+            <th scope="row">YouTube Music</th>
+            <td>Yes (Google account)</td>
+            <td>Cloud-side personalization</td>
+            <td>Official synced lyrics (region/tier dependent)</td>
+            <td>Paid subscription required</td>
+            <td>Yes</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="table-caption-note">Every unofficial client depends on third-party source availability and content restrictions; playback, lyrics, and offline downloads may vary by track or region. See our dedicated <a href="/blog/aroha-music-vs-innertune/">Aroha Music vs InnerTune comparison</a> for a deeper head-to-head breakdown.</p>
+
+    <h2 id="how-5mb">4. How Aroha stays around 5 MB without feeling bare</h2>
+    <p>Shrinking an app by removing features is easy. Keeping smart personalization, smooth crossfades, word-timed lyrics, Android Auto browsing, widgets, and Glimpses video previews inside <strong>5.46 MiB</strong> (and under <strong>5 MiB</strong> without optional Firebase) comes down to deliberate Android engineering:</p>
+    <ul>
+      <li><strong>One lean Android-native stack:</strong> Built directly with Kotlin, Jetpack Compose, Media3 (ExoPlayer + MediaLibraryService), and NewPipeExtractor—no cross-platform runtime overhead and no bundled multi-architecture FFmpeg binaries.</li>
+      <li><strong>R8 shrinking &amp; ProfileInstaller:</strong> Release builds aggressively shrink unused bytecode and resources, while baseline profiles via ProfileInstaller keep startup crisp.</li>
+      <li><strong>Intelligence via smart heuristics, not bloated SDKs:</strong> Adaptive radio steering, skip suppression, artist diversity saturation, time-of-day Speed Dial ranking, and 1-hop related-track expansion run in pure Kotlin directly on device—instant, private, and virtually zero extra APK bytes.</li>
+      <li><strong>Shared networking &amp; strict memory bounds:</strong> One shared <code>OkHttpClient</code> across all six lyrics providers, capped metadata and crossfade buffers, batched history writes (no flash-storage write storms while listening), and adaptive UI progress polling keep runtime RAM and CPU light even on older hardware.</li>
+      <li><strong>Minimal tracking surface:</strong> Standard builds ship zero Firebase SDKs, and optional Firebase builds keep crash reporting off by default. Listening history and Insights never leave your phone.</li>
+    </ul>
+
+    <div class="callout">
+      <h3>Why download size ≠ runtime bloat</h3>
+      <p>Keep in mind that APK size measures the installer, not cached audio. Every music app grows as it stores album artwork or offline tracks. The real win of Aroha’s ~5 MB build is what it <em>doesn’t</em> load into memory on launch: fewer third-party frameworks, fewer duplicate media engines, and cleaner background resource usage.</p>
+    </div>
+
+    <h2 id="who-wins">5. Which app fits your listening style?</h2>
+    <div class="compare-grid">
+      <div class="compare-card compare-card-aroha">
+        <h3>Choose Aroha Music (~5 MB)</h3>
+        <ul>
+          <li>You want fast installs, minimal storage footprint, and lean background performance on Android 8.0+.</li>
+          <li>You refuse to log in with a Google account but still want smart, evolving mixes and radio steering.</li>
+          <li>You want resilient lyrics across six providers plus Glimpses swipeable discovery in one tidy app.</li>
+        </ul>
+      </div>
+      <div class="compare-card">
+        <h3>Choose another client</h3>
+        <ul>
+          <li><strong>Metrolist</strong> — if you want optional Google account sync and cross-platform Android, iOS, and desktop apps.</li>
+          <li><strong>OuterTune</strong> — if your primary need is deep local FLAC/ALAC management with FFmpeg decoding and pitch/tempo tweaks.</li>
+          <li><strong>SimpMusic</strong> — if you want SponsorBlock skipping, a 10-band AutoEq equalizer, AI lyric translations, and multiple player skins—and don’t mind a 30–57 MiB APK.</li>
+        </ul>
+      </div>
+    </div>
+
+    <p>That is the real beauty of open-source Android software: every tool optimizes for a slightly different listener. If your priority is <strong>small, smart, fast, ad-free, and strictly private on your phone</strong>, Aroha Music is built specifically for you.</p>
+
+    <div class="article-cta">
+      <div>
+        <h2>Try a ~5 MB music player today</h2>
+        <p>Install the official v1.4.1 universal APK (5.46 MiB) straight from GitHub Releases—no login, no ads, verified with SHA-256 checksums.</p>
+      </div>
+      <div class="article-cta-actions">
+        <a class="button" href="https://github.com/ArohaMusic/Aroha-Music-App/releases/latest/download/Aroha-Music-latest.apk">Download v1.4.1 APK</a>
+        <a class="button button-outline" href="/#experience">See real screenshots</a>
+      </div>
+    </div>
+
+    <section class="related-posts" aria-labelledby="related-all-heading">
+      <h2 id="related-all-heading">Read next</h2>
+      <div class="post-grid">
+        <article class="post-card">
+          <div class="post-card-top">
+            <span class="post-badge">Head-to-Head</span>
+            <span class="post-meta">Dec 26, 2026</span>
+          </div>
+          <h3>Aroha Music vs InnerTune: Size, Speed, and Smart Features Compared</h3>
+          <p>A closer look at InnerTune v0.5.10 versus Aroha Music v1.4.1 on adaptive radio, lyrics fallback, v1.4.1 playback optimizations, and maintenance status.</p>
+          <div class="post-card-footer">
+            <span class="post-highlight-pill">5.46 MiB vs 6.54–24.61 MiB</span>
+            <a class="post-card-link" href="/blog/aroha-music-vs-innertune/">Read comparison</a>
+          </div>
+        </article>
+        <article class="post-card">
+          <div class="post-card-top">
+            <span class="post-badge">Privacy</span>
+            <span class="post-meta">Policy Summary</span>
+          </div>
+          <h3>How Aroha handles privacy &amp; local history</h3>
+          <p>Understand what stays on your phone, how standard vs. optional Firebase builds differ, and what external music providers receive.</p>
+          <div class="post-card-footer">
+            <span class="post-highlight-pill">No account required</span>
+            <a class="post-card-link" href="/privacy/">Read privacy page</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </article>
+</main>
+
+<footer class="site-footer section-shell">
+  <div class="footer-top">
+    <a class="brand" href="/" aria-label="Aroha Music home"><img src="/assets/icon.svg" alt="" width="38" height="38"><span>aroha<span class="brand-light">music</span><span class="brand-period">.</span></span></a>
+    <p>Ad-free music for Android.</p>
+    <div>
+      <a href="/blog/">Comparisons</a>
+      <a href="/privacy/">Privacy</a>
+      <a href="https://github.com/ArohaMusic/Aroha-Music-App/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">License</a>
+      <a href="https://github.com/ArohaMusic/Aroha-Music-App" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span id="copyright-year">2026</span> Aroha Music. Built with a love for music.</span>
+    <span>Free. Ad-free. Open source.</span>
+  </div>
+  <p class="legal-note">Aroha Music is an unofficial client, independent of Google, YouTube, InnerTune, OuterTune, Metrolist, SimpMusic, RiMusic, and ViMusic. External recordings, lyrics, artwork, and provider brands belong to their respective owners. Playback and downloads depend on source availability and content restrictions.</p>
+</footer>
+</body>
+</html>
